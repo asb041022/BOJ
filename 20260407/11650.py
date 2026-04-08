@@ -10,4 +10,3 @@ num.sort()
 
 for i in num:
     print(i[0],i[1])
-
